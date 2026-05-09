@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — Rinora</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; max-width: 760px; margin: 40px auto; padding: 0 24px; line-height: 1.65; color: #1d1d1f; background: #fafafa; }
+  h1 { font-size: 28px; margin-bottom: 4px; }
+  h2 { font-size: 20px; margin-top: 32px; color: #2c2c54; }
+  h3 { font-size: 16px; margin-top: 20px; }
+  p, li { color: #3c3c43; }
+  code { background: #f0f0f5; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+  .meta { color: #86868b; font-size: 14px; margin-bottom: 32px; }
+  ul { padding-left: 22px; }
+  a { color: #0066cc; }
+</style>
+</head>
+<body>
+
+<h1>Privacy Policy</h1>
+<p class="meta">Rinora &middot; Last updated: May 8, 2026</p>
+
+<p>This Privacy Policy describes how <strong>Rinora</strong> ("we", "us", or "the App") handles your information when you use our iOS application. We built Rinora to be <strong>privacy-first</strong>: your notes are encrypted on your device before they leave it, and we cannot read them.</p>
+
+<h2>1. Information We Collect</h2>
+
+<h3>1.1 Information You Provide</h3>
+<ul>
+  <li><strong>Notes</strong> — text you type or speak into the App. Notes are end-to-end encrypted on your device using AES-GCM with keys derived from your account password via Argon2id. We store only the ciphertext.</li>
+  <li><strong>Voice recordings</strong> — when you use the microphone, audio is processed by Apple's on-device speech recognition. The audio itself is not transmitted to Rinora's servers.</li>
+  <li><strong>Account information</strong> — when you sign in with Apple, we receive your Apple-issued user identifier and (if you choose) a relay email. We do not receive your real Apple ID email unless you explicitly share it.</li>
+</ul>
+
+<h3>1.2 Information Collected Automatically</h3>
+<ul>
+  <li><strong>Crash reports and diagnostics</strong> — if you opt in to share with developers via iOS Settings, Apple sends us anonymized crash logs.</li>
+  <li><strong>Usage counters</strong> — we count how many AI enrichment requests you make per month to enforce free-tier limits. We do not record what those notes contain.</li>
+</ul>
+
+<h3>1.3 Information We Do NOT Collect</h3>
+<ul>
+  <li>We do not collect advertising identifiers (IDFA).</li>
+  <li>We do not track your location unless you explicitly attach a location to a note.</li>
+  <li>We do not access your contacts, photos, or files unless you explicitly share them with the App.</li>
+  <li>We do not sell, rent, or trade your information to third parties for marketing.</li>
+</ul>
+
+<h2>2. How We Use Information</h2>
+
+<ul>
+  <li>To store and sync your encrypted notes across your devices.</li>
+  <li>To process AI-based note enrichment (auto-tagging, categorization, summary) when you submit a note.</li>
+  <li>To authenticate your account and prevent abuse.</li>
+  <li>To respond to your support requests.</li>
+</ul>
+
+<h2>3. Third-Party Services</h2>
+
+<p>Rinora relies on the following third-party services. Each receives only the minimum data necessary:</p>
+
+<ul>
+  <li><strong>Apple Sign In</strong> — used for authentication. Subject to <a href="https://www.apple.com/legal/privacy/" target="_blank">Apple's Privacy Policy</a>.</li>
+  <li><strong>Supabase</strong> (hosted in the United States) — stores your encrypted notes and account record. Supabase cannot decrypt your notes. <a href="https://supabase.com/privacy" target="_blank">Supabase Privacy Policy</a>.</li>
+  <li><strong>Anthropic Claude API</strong> — when you submit a note for AI enrichment, the plaintext content is sent to Anthropic's servers for processing and is not retained for training. <a href="https://www.anthropic.com/privacy" target="_blank">Anthropic Privacy Policy</a>.</li>
+  <li><strong>OpenAI API</strong> — used to generate vector embeddings for search. Plaintext content is sent and is not retained for training under their API terms. <a href="https://openai.com/policies/privacy-policy" target="_blank">OpenAI Privacy Policy</a>.</li>
+</ul>
+
+<p><strong>Important:</strong> When you submit a note for AI enrichment (Phase 2 feature, opt-in), the plaintext leaves your device temporarily so Claude / OpenAI can process it. Notes that are not submitted for enrichment remain encrypted at all times.</p>
+
+<h2>4. Encryption and Data Security</h2>
+
+<ul>
+  <li>Notes are encrypted with <strong>AES-256-GCM</strong> on your device before upload.</li>
+  <li>Your encryption key is derived from your account password using <strong>Argon2id</strong>.</li>
+  <li>All network traffic uses <strong>TLS 1.2+ (HTTPS)</strong>.</li>
+  <li>We never see, store, or transmit your password in plaintext.</li>
+</ul>
+
+<h2>5. Data Retention and Deletion</h2>
+
+<ul>
+  <li>Your notes are kept until you delete them or delete your account.</li>
+  <li>To delete your account and all associated data, email <a href="mailto:harley510396@gmail.com">harley510396@gmail.com</a> from the address linked to your account, or use the in-app "Delete Account" option (when available).</li>
+  <li>Account deletion is irreversible and removes all your encrypted notes from our servers within 30 days.</li>
+</ul>
+
+<h2>6. Children's Privacy</h2>
+
+<p>Rinora is not directed at children under 13. We do not knowingly collect personal information from children under 13. If you believe a child has provided us information, contact us and we will delete it.</p>
+
+<h2>7. Your Rights</h2>
+
+<p>Depending on your jurisdiction (EU/UK/California), you may have the right to:</p>
+<ul>
+  <li>Access the personal data we hold about you.</li>
+  <li>Request correction or deletion.</li>
+  <li>Object to processing or request data portability.</li>
+  <li>Lodge a complaint with your local data protection authority.</li>
+</ul>
+<p>To exercise any of these rights, email <a href="mailto:harley510396@gmail.com">harley510396@gmail.com</a>.</p>
+
+<h2>8. International Data Transfers</h2>
+
+<p>Our servers are located in the United States. By using Rinora, you consent to the transfer of your encrypted data to the United States. Because notes are end-to-end encrypted, the content is not readable in transit or at rest by us.</p>
+
+<h2>9. Changes to This Policy</h2>
+
+<p>We may update this Privacy Policy from time to time. The "Last updated" date at the top reflects the latest revision. Material changes will be communicated through Rinora or by email.</p>
+
+<h2>10. Contact</h2>
+
+<p>If you have questions about this Privacy Policy, contact:</p>
+<p>
+  <strong>Hao Li</strong><br>
+  Email: <a href="mailto:harley510396@gmail.com">harley510396@gmail.com</a>
+</p>
+
+</body>
+</html>

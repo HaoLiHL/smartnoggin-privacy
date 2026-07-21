@@ -19,7 +19,7 @@
 <body>
 
 <h1>Privacy Policy</h1>
-<p class="meta">Rinora &middot; Last updated: May 8, 2026</p>
+<p class="meta">Rinora &middot; Last updated: July 21, 2026</p>
 
 <p>This Privacy Policy describes how <strong>Rinora</strong> ("we", "us", or "the App") handles your information when you use our iOS application. We built Rinora to be <strong>privacy-first</strong>: your notes are encrypted on your device before they leave it, and we cannot read them.</p>
 
@@ -28,7 +28,7 @@
 <h3>1.1 Information You Provide</h3>
 <ul>
   <li><strong>Notes</strong> — text you type or speak into the App. Notes are end-to-end encrypted on your device using AES-GCM with keys derived from your account password via Argon2id. We store only the ciphertext.</li>
-  <li><strong>Voice recordings</strong> — when you use the microphone, audio is processed by Apple's on-device speech recognition. The audio itself is not transmitted to Rinora's servers.</li>
+  <li><strong>Voice recordings</strong> — when you use the microphone, audio is processed by Apple's speech recognition, on-device by default or on Apple's servers when you enable higher-quality server recognition in Settings. The audio itself is never transmitted to Rinora's servers or to any AI provider; only the resulting text transcript is treated as note text.</li>
   <li><strong>Account information</strong> — when you sign in with Apple, we receive your Apple-issued user identifier and (if you choose) a relay email. We do not receive your real Apple ID email unless you explicitly share it.</li>
 </ul>
 
@@ -50,7 +50,7 @@
 
 <ul>
   <li>To store and sync your encrypted notes across your devices.</li>
-  <li>To process AI-based note enrichment (auto-tagging, categorization, summary) when you submit a note.</li>
+  <li>To process AI-based note enrichment (auto-tagging, categorization, summary, search embeddings) and answer your questions — <strong>only after you have explicitly enabled AI features in the App</strong> (see Section 3).</li>
   <li>To authenticate your account and prevent abuse.</li>
   <li>To respond to your support requests.</li>
 </ul>
@@ -62,11 +62,41 @@
 <ul>
   <li><strong>Apple Sign In</strong> — used for authentication. Subject to <a href="https://www.apple.com/legal/privacy/" target="_blank">Apple's Privacy Policy</a>.</li>
   <li><strong>Supabase</strong> (hosted in the United States) — stores your encrypted notes and account record. Supabase cannot decrypt your notes. <a href="https://supabase.com/privacy" target="_blank">Supabase Privacy Policy</a>.</li>
-  <li><strong>Anthropic Claude API</strong> — when you submit a note for AI enrichment, the plaintext content is sent to Anthropic's servers for processing and is not retained for training. <a href="https://www.anthropic.com/privacy" target="_blank">Anthropic Privacy Policy</a>.</li>
-  <li><strong>OpenAI API</strong> — used to generate vector embeddings for search. Plaintext content is sent and is not retained for training under their API terms. <a href="https://openai.com/policies/privacy-policy" target="_blank">OpenAI Privacy Policy</a>.</li>
+  <li><strong>Third-party AI providers</strong> — see Section 3.1 below.</li>
 </ul>
 
-<p><strong>Important:</strong> When you submit a note for AI enrichment (Phase 2 feature, opt-in), the plaintext leaves your device temporarily so Claude / OpenAI can process it. Notes that are not submitted for enrichment remain encrypted at all times.</p>
+<h3>3.1 Third-Party AI Providers</h3>
+
+<p>Rinora's AI features (auto-tagging, summaries, smart split, image text
+recognition, and Ask answers) are <strong>off until you enable them</strong>.
+The App asks for your explicit permission during onboarding (or on first
+launch after updating), and you can turn AI features on or off at any time in
+<em>Settings → Privacy</em>.</p>
+
+<p><strong>What is sent:</strong> when AI features are enabled and you capture,
+edit, split, or ask a question about a note, the note's plaintext text
+(including voice transcripts and content shared from other apps, and — for
+image features — the image itself) is sent through Rinora's server-side proxy
+to one of the AI providers below. The proxy attaches your account identifier
+for rate-limiting only; providers receive the content solely to generate the
+response, and Rinora discards the plaintext after processing.</p>
+
+<p><strong>Who receives it:</strong> depending on the request type and current
+availability, one of:</p>
+
+<ul>
+  <li><strong>OpenAI</strong> (also generates search embeddings) — <a href="https://openai.com/policies/privacy-policy" target="_blank">Privacy Policy</a>. API inputs are not used to train their models.</li>
+  <li><strong>Google (Gemini API)</strong> — <a href="https://policies.google.com/privacy" target="_blank">Privacy Policy</a> and <a href="https://ai.google.dev/gemini-api/terms" target="_blank">Gemini API Terms</a>.</li>
+  <li><strong>Anthropic (Claude API)</strong> — <a href="https://www.anthropic.com/privacy" target="_blank">Privacy Policy</a>. API inputs are not used to train their models.</li>
+  <li><strong>DeepSeek</strong> — <a href="https://platform.deepseek.com/downloads/DeepSeek%20Privacy%20Policy.html" target="_blank">Privacy Policy</a>.</li>
+  <li><strong>Xiaomi (MiMo API)</strong> — <a href="https://privacy.mi.com/all/en_US/" target="_blank">Privacy Policy</a>.</li>
+</ul>
+
+<p>Each provider is contractually bound by its API terms to protect the data
+it processes. Notes in categories you exclude (credentials, medical, finance —
+configurable in Settings), notes you individually mark as private, and all
+notes while AI features are disabled are <strong>never</strong> sent to any AI
+provider.</p>
 
 <h2>4. Encryption and Data Security</h2>
 
